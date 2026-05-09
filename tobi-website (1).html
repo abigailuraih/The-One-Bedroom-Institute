@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The One Bedroom Institute — Premium Living in Lagos</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --white: #FFFFFF;
+    --cream: #FAF8F4;
+    --beige: #EDE8DF;
+    --sand: #D6CEC0;
+    --warm-gray: #B5AFA6;
+    --stone: #8A8278;
+    --charcoal: #3D3730;
+    --black: #1A1714;
+    --accent: #C9A96E;
+    --serif: 'Cormorant Garamond', Georgia, serif;
+    --sans: 'Jost', system-ui, sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--sans);
+    background: var(--white);
+    color: var(--charcoal);
+    font-weight: 300;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1.5rem 3rem;
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--beige);
+  }
+
+  .nav-logo {
+    font-family: var(--serif);
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    color: var(--black);
+    text-decoration: none;
+  }
+
+  .nav-logo span {
+    display: block;
+    font-size: 0.6rem;
+    font-family: var(--sans);
+    font-weight: 400;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--stone);
+    margin-top: 1px;
+  }
+
+  .nav-links {
+    display: flex; gap: 2.5rem; list-style: none;
+  }
+
+  .nav-links a {
+    font-size: 0.75rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--charcoal);
+    text-decoration: none;
+    font-weight: 400;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--accent); }
+
+  .nav-cta {
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-weight: 400;
+    padding: 0.65rem 1.5rem;
+    background: var(--black);
+    color: var(--white);
+    text-decoration: none;
+    transition: background 0.25s;
+  }
+
+  .nav-cta:hover { background: var(--charcoal); }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    background: var(--cream);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 8rem 4rem 6rem 3rem;
+    z-index: 2;
+  }
+
+  .hero-eyebrow {
+    font-size: 0.68rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 400;
+    margin-bottom: 2rem;
+  }
+
+  .hero-title {
+    font-family: var(--serif);
+    font-size: clamp(3.2rem, 5.5vw, 5.5rem);
+    font-weight: 300;
+    line-height: 1.1;
+    color: var(--black);
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-title em {
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  .hero-sub {
+    font-size: 0.95rem;
+    color: var(--stone);
+    max-width: 380px;
+    line-height: 1.75;
+    margin-bottom: 3rem;
+  }
+
+  .hero-actions {
+    display: flex; gap: 1rem; flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-weight: 400;
+    padding: 0.9rem 2rem;
+    background: var(--black);
+    color: var(--white);
+    text-decoration: none;
+    transition: background 0.25s;
+    display: inline-block;
+  }
+
+  .btn-primary:hover { background: var(--charcoal); }
+
+  .btn-outline {
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-weight: 400;
+    padding: 0.9rem 2rem;
+    background: transparent;
+    color: var(--black);
+    border: 1px solid var(--sand);
+    text-decoration: none;
+    transition: border-color 0.25s, color 0.25s;
+    display: inline-block;
+  }
+
+  .btn-outline:hover { border-color: var(--black); }
+
+  .hero-image {
+    position: relative;
+    overflow: hidden;
+    background: var(--beige);
+  }
+
+  .hero-image-inner {
+    width: 100%; height: 100%;
+    background: linear-gradient(160deg, #D6CEC0 0%, #C4B89A 40%, #B0A080 100%);
+    position: relative;
+  }
+
+  .hero-image-overlay {
+    position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='400' height='600' viewBox='0 0 400 600' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='40' y='80' width='320' height='440' rx='2' fill='%23EDE8DF' opacity='0.3'/%3E%3Crect x='80' y='120' width='240' height='360' rx='1' fill='%23EDE8DF' opacity='0.2'/%3E%3Cline x1='160' y1='80' x2='160' y2='520' stroke='%23B5AFA6' stroke-width='0.5' opacity='0.4'/%3E%3Cline x1='240' y1='80' x2='240' y2='520' stroke='%23B5AFA6' stroke-width='0.5' opacity='0.4'/%3E%3Ccircle cx='200' cy='300' r='60' fill='none' stroke='%23C9A96E' stroke-width='0.8' opacity='0.5'/%3E%3C/svg%3E");
+    background-size: cover;
+    background-position: center;
+  }
+
+  .hero-label {
+    position: absolute; bottom: 2rem; left: 2rem;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--charcoal);
+    font-weight: 400;
+  }
+
+  /* TRUST BAR */
+  .trust-bar {
+    background: var(--black);
+    padding: 1.25rem 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+  }
+
+  .trust-text {
+    font-size: 0.68rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--sand);
+    font-weight: 400;
+  }
+
+  .trust-divider {
+    width: 1px;
+    height: 16px;
+    background: var(--stone);
+    opacity: 0.4;
+  }
+
+  /* SECTIONS */
+  section { padding: 6rem 3rem; }
+
+  .section-eyebrow {
+    font-size: 0.65rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 400;
+    margin-bottom: 1.5rem;
+    display: block;
+  }
+
+  .section-title {
+    font-family: var(--serif);
+    font-size: clamp(2.2rem, 4vw, 3.8rem);
+    font-weight: 300;
+    line-height: 1.15;
+    color: var(--black);
+    max-width: 680px;
+    margin-bottom: 1.5rem;
+  }
+
+  .section-title em { font-style: italic; color: var(--accent); }
+
+  .section-body {
+    font-size: 0.95rem;
+    color: var(--stone);
+    max-width: 520px;
+    line-height: 1.8;
+    margin-bottom: 2.5rem;
+  }
+
+  /* WHY TOBI */
+  .why-obi {
+    background: var(--cream);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+  }
+
+  .feature-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-top: 1rem;
+  }
+
+  .feature-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    font-size: 0.92rem;
+    color: var(--charcoal);
+    font-weight: 300;
+  }
+
+  .feature-list li::before {
+    content: '';
+    width: 24px;
+    height: 1px;
+    background: var(--accent);
+    margin-top: 0.6rem;
+    flex-shrink: 0;
+  }
+
+  .why-visual {
+    aspect-ratio: 4/5;
+    background: var(--beige);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .why-visual-inner {
+    position: absolute; inset: 0;
+    background: linear-gradient(200deg, #EDE8DF 0%, #D6CEC0 60%, #C4B89A 100%);
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  .room-illustration {
+    width: 80%; opacity: 0.6;
+  }
+
+  /* APARTMENTS */
+  .apartments { background: var(--white); }
+
+  .apartment-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 3.5rem;
+  }
+
+  .apt-card {
+    border: 1px solid var(--beige);
+    overflow: hidden;
+    transition: border-color 0.25s;
+  }
+
+  .apt-card:hover { border-color: var(--sand); }
+
+  .apt-image {
+    aspect-ratio: 4/3;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .apt-image-inner {
+    width: 100%; height: 100%;
+    transition: transform 0.5s ease;
+  }
+
+  .apt-card:hover .apt-image-inner { transform: scale(1.04); }
+
+  .apt-image-bg {
+    width: 100%; height: 100%;
+    display: flex; align-items: center; justify-content: center;
+  }
+
+  .apt-tag {
+    position: absolute; top: 1rem; left: 1rem;
+    font-size: 0.62rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    background: var(--white);
+    color: var(--charcoal);
+    padding: 0.35rem 0.75rem;
+    font-weight: 400;
+  }
+
+  .apt-body { padding: 1.5rem; }
+
+  .apt-location {
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 400;
+    margin-bottom: 0.5rem;
+  }
+
+  .apt-name {
+    font-family: var(--serif);
+    font-size: 1.35rem;
+    font-weight: 400;
+    color: var(--black);
+    margin-bottom: 1rem;
+    line-height: 1.3;
+  }
+
+  .apt-features {
+    list-style: none;
+    margin-bottom: 1.5rem;
+  }
+
+  .apt-features li {
+    font-size: 0.8rem;
+    color: var(--stone);
+    padding: 0.3rem 0;
+    border-bottom: 1px solid var(--cream);
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .apt-features li::before {
+    content: '';
+    width: 14px;
+    height: 1px;
+    background: var(--sand);
+    flex-shrink: 0;
+  }
+
+  .apt-cta {
+    font-size: 0.68rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--black);
+    text-decoration: none;
+    font-weight: 400;
+    border-bottom: 1px solid var(--black);
+    padding-bottom: 2px;
+    transition: color 0.2s, border-color 0.2s;
+    display: inline-block;
+  }
+
+  .apt-cta:hover { color: var(--accent); border-color: var(--accent); }
+
+  /* CORPORATE */
+  .corporate {
+    background: var(--black);
+    color: var(--white);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+  }
+
+  .corporate .section-title { color: var(--white); max-width: none; }
+  .corporate .section-title em { color: var(--accent); }
+  .corporate .section-body { color: var(--sand); }
+  .corporate .section-eyebrow { color: var(--accent); }
+
+  .corporate .feature-list li { color: var(--beige); }
+  .corporate .feature-list li::before { background: var(--accent); }
+
+  .corp-visual {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: var(--charcoal);
+  }
+
+  .corp-stat {
+    background: #231F1B;
+    padding: 2.5rem 2rem;
+    text-align: center;
+  }
+
+  .corp-number {
+    font-family: var(--serif);
+    font-size: 3rem;
+    font-weight: 300;
+    color: var(--accent);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+
+  .corp-label {
+    font-size: 0.68rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--warm-gray);
+    font-weight: 400;
+  }
+
+  .btn-primary-inverse {
+    font-size: 0.7rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-weight: 400;
+    padding: 0.9rem 2rem;
+    background: var(--white);
+    color: var(--black);
+    text-decoration: none;
+    transition: background 0.25s, color 0.25s;
+    display: inline-block;
+    margin-top: 2rem;
+  }
+
+  .btn-primary-inverse:hover { background: var(--beige); }
+
+  /* PILLARS */
+  .experience { background: var(--cream); text-align: center; }
+
+  .experience .section-title { margin: 0 auto 1.5rem; text-align: center; }
+  .experience .section-body { margin: 0 auto 4rem; text-align: center; }
+
+  .pillars {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    background: var(--sand);
+    border: 2px solid var(--sand);
+    margin-top: 2rem;
+  }
+
+  .pillar {
+    background: var(--cream);
+    padding: 3rem 2rem;
+    text-align: center;
+    transition: background 0.25s;
+  }
+
+  .pillar:hover { background: var(--white); }
+
+  .pillar-num {
+    font-family: var(--serif);
+    font-size: 4rem;
+    font-weight: 300;
+    color: var(--beige);
+    line-height: 1;
+    margin-bottom: 1.5rem;
+    display: block;
+  }
+
+  .pillar-title {
+    font-family: var(--serif);
+    font-size: 1.5rem;
+    font-weight: 400;
+    color: var(--black);
+    margin-bottom: 0.75rem;
+  }
+
+  .pillar-desc {
+    font-size: 0.82rem;
+    color: var(--stone);
+    line-height: 1.7;
+  }
+
+  /* TESTIMONIALS */
+  .testimonials { background: var(--white); }
+
+  .testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    margin-top: 3.5rem;
+  }
+
+  .testimonial-card {
+    border: 1px solid var(--beige);
+    padding: 2.5rem 2rem;
+    position: relative;
+  }
+
+  .quote-mark {
+    font-family: var(--serif);
+    font-size: 5rem;
+    color: var(--beige);
+    line-height: 1;
+    margin-bottom: -1rem;
+    display: block;
+    font-weight: 300;
+  }
+
+  .testimonial-text {
+    font-family: var(--serif);
+    font-size: 1.05rem;
+    font-weight: 300;
+    font-style: italic;
+    color: var(--charcoal);
+    line-height: 1.7;
+    margin-bottom: 1.5rem;
+  }
+
+  .testimonial-author {
+    border-top: 1px solid var(--beige);
+    padding-top: 1rem;
+  }
+
+  .testimonial-name {
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: var(--black);
+    letter-spacing: 0.05em;
+  }
+
+  .testimonial-role {
+    font-size: 0.72rem;
+    color: var(--stone);
+    margin-top: 0.25rem;
+  }
+
+  /* PROPERTY OWNERS */
+  .owners {
+    background: var(--beige);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6rem;
+    align-items: center;
+  }
+
+  .benefit-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .benefit-item {
+    padding: 1.5rem;
+    background: var(--white);
+    border: 1px solid var(--sand);
+  }
+
+  .benefit-icon {
+    font-family: var(--serif);
+    font-size: 1.8rem;
+    color: var(--accent);
+    font-style: italic;
+    display: block;
+    margin-bottom: 0.75rem;
+  }
+
+  .benefit-title {
+    font-size: 0.85rem;
+    font-weight: 400;
+    color: var(--black);
+    margin-bottom: 0.4rem;
+    letter-spacing: 0.04em;
+  }
+
+  .benefit-desc {
+    font-size: 0.78rem;
+    color: var(--stone);
+    line-height: 1.65;
+  }
+
+  /* ABOUT */
+  .about { background: var(--white); text-align: center; }
+
+  .about .section-title {
+    margin: 0 auto 1.5rem;
+    text-align: center;
+    max-width: 800px;
+  }
+
+  .about .section-body {
+    margin: 0 auto 2rem;
+    text-align: center;
+    max-width: 600px;
+    font-size: 1rem;
+  }
+
+  .about-line {
+    width: 40px;
+    height: 1px;
+    background: var(--accent);
+    margin: 2rem auto;
+  }
+
+  /* FINAL CTA */
+  .final-cta {
+    background: var(--black);
+    text-align: center;
+    padding: 8rem 3rem;
+  }
+
+  .final-cta .section-title {
+    color: var(--white);
+    margin: 0 auto 1.5rem;
+    text-align: center;
+  }
+
+  .final-cta .section-body {
+    color: var(--sand);
+    margin: 0 auto 3rem;
+    text-align: center;
+  }
+
+  .final-cta-buttons {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  /* FOOTER */
+  footer {
+    background: #100E0C;
+    padding: 4rem 3rem 2rem;
+    color: var(--warm-gray);
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 4rem;
+    margin-bottom: 3rem;
+    padding-bottom: 3rem;
+    border-bottom: 1px solid #2A2520;
+  }
+
+  .footer-brand {
+    font-family: var(--serif);
+    font-size: 1.2rem;
+    font-weight: 400;
+    color: var(--white);
+    margin-bottom: 1rem;
+  }
+
+  .footer-tagline {
+    font-size: 0.82rem;
+    color: var(--stone);
+    line-height: 1.7;
+    max-width: 240px;
+  }
+
+  .footer-heading {
+    font-size: 0.65rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--sand);
+    font-weight: 400;
+    margin-bottom: 1.25rem;
+  }
+
+  .footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+  }
+
+  .footer-links a {
+    font-size: 0.82rem;
+    color: var(--stone);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover { color: var(--white); }
+
+  .footer-contact-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 1rem;
+  }
+
+  .footer-contact-label {
+    font-size: 0.62rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--stone);
+  }
+
+  .footer-contact-value {
+    font-size: 0.88rem;
+    color: var(--warm-gray);
+  }
+
+  .footer-contact-value a {
+    color: var(--warm-gray);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .footer-contact-value a:hover { color: var(--accent); }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.72rem;
+    color: #4A4540;
+  }
+
+  /* WHATSAPP FLOAT */
+  .whatsapp-float {
+    position: fixed;
+    bottom: 2rem; right: 2rem;
+    z-index: 200;
+    width: 52px; height: 52px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 4px 16px rgba(37, 211, 102, 0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .whatsapp-float:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+  }
+
+  .whatsapp-float svg { width: 26px; height: 26px; }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero-content > * {
+    opacity: 0;
+    animation: fadeUp 0.8s ease forwards;
+  }
+
+  .hero-eyebrow { animation-delay: 0.2s; }
+  .hero-title { animation-delay: 0.4s; }
+  .hero-sub { animation-delay: 0.6s; }
+  .hero-actions { animation-delay: 0.8s; }
+
+  /* APT IMAGE COLORS */
+  .apt-bg-1 { background: linear-gradient(140deg, #E8E0D4 0%, #CFC3AF 100%); }
+  .apt-bg-2 { background: linear-gradient(140deg, #DDD5C8 0%, #C8B99F 100%); }
+  .apt-bg-3 { background: linear-gradient(140deg, #E4DDD3 0%, #D4C9B8 100%); }
+
+  /* MOBILE */
+  @media (max-width: 900px) {
+    nav { padding: 1.25rem 1.5rem; }
+    .nav-links { display: none; }
+    section { padding: 4rem 1.5rem; }
+    .hero { grid-template-columns: 1fr; min-height: auto; }
+    .hero-content { padding: 8rem 1.5rem 3rem; }
+    .hero-image { height: 50vw; min-height: 280px; }
+    .why-obi { grid-template-columns: 1fr; gap: 3rem; }
+    .apartment-grid { grid-template-columns: 1fr; }
+    .corporate { grid-template-columns: 1fr; gap: 3rem; }
+    .pillars { grid-template-columns: 1fr 1fr; }
+    .testimonial-grid { grid-template-columns: 1fr; }
+    .owners { grid-template-columns: 1fr; gap: 3rem; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .trust-bar { gap: 1.5rem; }
+    .trust-divider { display: none; }
+    .corp-visual { display: none; }
+    .benefit-grid { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">
+    TOBI
+    <span>The One Bedroom Institute</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#apartments">Apartments</a></li>
+    <li><a href="#corporate">Corporate</a></li>
+    <li><a href="#owners">Owners</a></li>
+    <li><a href="#about">About</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Book Your Stay</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" style="padding: 0;">
+  <div class="hero-content">
+    <span class="hero-eyebrow">Ikoyi &amp; Lekki, Lagos</span>
+    <h1 class="hero-title">Premium Living,<br><em>Designed</em><br>for You</h1>
+    <p class="hero-sub">Fully serviced one-bedroom apartments tailored for short stays, long stays, and everything in between.</p>
+    <div class="hero-actions">
+      <a href="#apartments" class="btn-primary">Book Your Stay</a>
+      <a href="#apartments" class="btn-outline">View Apartments</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <div class="hero-image-inner">
+      <div class="hero-image-overlay"></div>
+      <svg viewBox="0 0 500 700" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:100%;position:absolute;top:0;left:0;opacity:0.18">
+        <rect x="60" y="100" width="380" height="500" fill="none" stroke="#8A8278" stroke-width="0.8"/>
+        <rect x="100" y="140" width="300" height="420" fill="none" stroke="#8A8278" stroke-width="0.4"/>
+        <line x1="60" y1="350" x2="440" y2="350" stroke="#C9A96E" stroke-width="0.6"/>
+        <rect x="150" y="200" width="90" height="120" fill="#C4B89A" opacity="0.3"/>
+        <rect x="260" y="200" width="90" height="120" fill="#C4B89A" opacity="0.3"/>
+        <rect x="150" y="380" width="200" height="80" fill="#B0A080" opacity="0.2"/>
+        <circle cx="250" cy="280" r="8" fill="#C9A96E" opacity="0.6"/>
+      </svg>
+    </div>
+    <span class="hero-label">Ikoyi Residence — Type A</span>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <span class="trust-text">Trusted by corporate clients</span>
+  <div class="trust-divider"></div>
+  <span class="trust-text">Professionals &amp; consultants</span>
+  <div class="trust-divider"></div>
+  <span class="trust-text">Diaspora &amp; returning residents</span>
+  <div class="trust-divider"></div>
+  <span class="trust-text">Long-stay executives</span>
+</div>
+
+<!-- WHY TOBI -->
+<section class="why-obi" id="why">
+  <div>
+    <span class="section-eyebrow">Why TOBI</span>
+    <h2 class="section-title">A Better Way to Stay in <em>Lagos</em></h2>
+    <p class="section-body">Short stays in Lagos are often inconsistent. We built TOBI to change that — a managed hospitality experience built around reliability, privacy, and genuine comfort.</p>
+    <ul class="feature-list">
+      <li>Fully furnished, move-in ready apartments</li>
+      <li>Prime locations in Ikoyi &amp; Lekki</li>
+      <li>Reliable availability — no last-minute cancellations</li>
+      <li>Designed for comfort, privacy, and productivity</li>
+      <li>Professionally managed from booking to check-out</li>
+    </ul>
+  </div>
+  <div class="why-visual">
+    <div class="why-visual-inner">
+      <svg viewBox="0 0 360 450" xmlns="http://www.w3.org/2000/svg" class="room-illustration">
+        <rect x="30" y="30" width="300" height="390" fill="none" stroke="#B5AFA6" stroke-width="0.8"/>
+        <rect x="60" y="180" width="100" height="140" fill="#D6CEC0" opacity="0.5"/>
+        <rect x="200" y="180" width="100" height="140" fill="#D6CEC0" opacity="0.5"/>
+        <rect x="80" y="60" width="200" height="100" fill="#EDE8DF" opacity="0.6"/>
+        <line x1="30" y1="340" x2="330" y2="340" stroke="#C9A96E" stroke-width="0.8" opacity="0.5"/>
+        <circle cx="180" cy="200" r="30" fill="none" stroke="#C9A96E" stroke-width="0.8" opacity="0.4"/>
+        <rect x="120" y="360" width="120" height="60" fill="#C4B89A" opacity="0.3"/>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- APARTMENTS -->
+<section class="apartments" id="apartments">
+  <span class="section-eyebrow">Our Apartments</span>
+  <h2 class="section-title">Spaces Designed to Receive You</h2>
+  <p class="section-body">Each apartment is curated for the professional who values consistency, the traveller who values calm, and the resident who values home.</p>
+
+  <div class="apartment-grid">
+
+    <div class="apt-card">
+      <div class="apt-image">
+        <div class="apt-image-inner">
+          <div class="apt-image-bg apt-bg-1" style="height:100%;">
+            <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" style="opacity:0.4">
+              <rect x="20" y="20" width="280" height="200" fill="none" stroke="#8A8278" stroke-width="0.6"/>
+              <rect x="40" y="80" width="80" height="100" fill="#C4B89A" opacity="0.5"/>
+              <rect x="200" y="80" width="80" height="100" fill="#C4B89A" opacity="0.5"/>
+              <rect x="100" y="160" width="120" height="40" fill="#B0A080" opacity="0.4"/>
+              <line x1="20" y1="160" x2="300" y2="160" stroke="#C9A96E" stroke-width="0.5"/>
+            </svg>
+          </div>
+        </div>
+        <span class="apt-tag">Available Now</span>
+      </div>
+      <div class="apt-body">
+        <p class="apt-location">Ikoyi</p>
+        <h3 class="apt-name">Ikoyi Executive One-Bedroom</h3>
+        <ul class="apt-features">
+          <li>High-speed Wi-Fi &amp; workspace</li>
+          <li>Fully equipped kitchen</li>
+          <li>24/7 security &amp; concierge</li>
+          <li>Daily housekeeping</li>
+        </ul>
+        <a href="#contact" class="apt-cta">Book Now</a>
+      </div>
+    </div>
+
+    <div class="apt-card">
+      <div class="apt-image">
+        <div class="apt-image-inner">
+          <div class="apt-image-bg apt-bg-2" style="height:100%;">
+            <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" style="opacity:0.4">
+              <rect x="20" y="20" width="280" height="200" fill="none" stroke="#8A8278" stroke-width="0.6"/>
+              <circle cx="160" cy="120" r="60" fill="none" stroke="#C9A96E" stroke-width="0.6"/>
+              <rect x="100" y="140" width="120" height="60" fill="#B0A080" opacity="0.3"/>
+              <line x1="160" y1="20" x2="160" y2="220" stroke="#8A8278" stroke-width="0.3" stroke-dasharray="4,4"/>
+            </svg>
+          </div>
+        </div>
+        <span class="apt-tag">Long Stay</span>
+      </div>
+      <div class="apt-body">
+        <p class="apt-location">Lekki Phase 1</p>
+        <h3 class="apt-name">Lekki Signature Suite</h3>
+        <ul class="apt-features">
+          <li>Private balcony with city views</li>
+          <li>King-size premium bedding</li>
+          <li>Dedicated parking</li>
+          <li>Weekly linen service</li>
+        </ul>
+        <a href="#contact" class="apt-cta">Book Now</a>
+      </div>
+    </div>
+
+    <div class="apt-card">
+      <div class="apt-image">
+        <div class="apt-image-inner">
+          <div class="apt-image-bg apt-bg-3" style="height:100%;">
+            <svg viewBox="0 0 320 240" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%" style="opacity:0.4">
+              <rect x="20" y="20" width="280" height="200" fill="none" stroke="#8A8278" stroke-width="0.6"/>
+              <rect x="30" y="60" width="120" height="80" fill="#C4B89A" opacity="0.4"/>
+              <rect x="170" y="60" width="120" height="80" fill="#C4B89A" opacity="0.4"/>
+              <rect x="80" y="160" width="160" height="40" fill="#B0A080" opacity="0.35"/>
+              <circle cx="160" cy="100" r="12" fill="#C9A96E" opacity="0.4"/>
+            </svg>
+          </div>
+        </div>
+        <span class="apt-tag">Corporate Rate</span>
+      </div>
+      <div class="apt-body">
+        <p class="apt-location">Ikoyi — Victoria Island Adjacent</p>
+        <h3 class="apt-name">The TOBI Classic</h3>
+        <ul class="apt-features">
+          <li>Business-class amenities</li>
+          <li>Flexible check-in &amp; check-out</li>
+          <li>Laundry service included</li>
+          <li>Airport transfer on request</li>
+        </ul>
+        <a href="#contact" class="apt-cta">Book Now</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CORPORATE -->
+<section class="corporate" id="corporate" style="padding: 6rem 3rem;">
+  <div>
+    <span class="section-eyebrow">Corporate Stays</span>
+    <h2 class="section-title">Built for Professionals<br>&amp; <em>Businesses</em></h2>
+    <p class="section-body">We provide seamless housing solutions for companies relocating staff, consultants on project rotations, and long-stay professionals who need more than a hotel room.</p>
+    <ul class="feature-list">
+      <li>Flexible stay durations — weekly, monthly, or longer</li>
+      <li>Dedicated account support for companies</li>
+      <li>Simple onboarding &amp; consolidated invoicing</li>
+      <li>Reliable, consistent experience across all stays</li>
+    </ul>
+    <a href="#contact" class="btn-primary-inverse">Enquire for Corporate Stays</a>
+  </div>
+  <div class="corp-visual">
+    <div class="corp-stat">
+      <div class="corp-number">96%</div>
+      <div class="corp-label">Guest Satisfaction</div>
+    </div>
+    <div class="corp-stat">
+      <div class="corp-number">48h</div>
+      <div class="corp-label">Average Onboarding</div>
+    </div>
+    <div class="corp-stat">
+      <div class="corp-number">2</div>
+      <div class="corp-label">Prime Locations</div>
+    </div>
+    <div class="corp-stat">
+      <div class="corp-number">365</div>
+      <div class="corp-label">Days Operational</div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE / PILLARS -->
+<section class="experience">
+  <span class="section-eyebrow" style="display:block; text-align:center;">The TOBI Experience</span>
+  <h2 class="section-title">Everything You Need.<br><em>Nothing You Don't.</em></h2>
+  <p class="section-body">TOBI apartments are designed for people who value simplicity, comfort, and the quiet confidence that comes from knowing your space is right.</p>
+
+  <div class="pillars">
+    <div class="pillar">
+      <span class="pillar-num">01</span>
+      <h3 class="pillar-title">Comfort</h3>
+      <p class="pillar-desc">Carefully curated interiors. Quality linens, premium appliances, and a space that actually feels like a home.</p>
+    </div>
+    <div class="pillar">
+      <span class="pillar-num">02</span>
+      <h3 class="pillar-title">Privacy</h3>
+      <p class="pillar-desc">Your apartment is yours. No shared spaces, no interruptions. Just the space and the quiet you came for.</p>
+    </div>
+    <div class="pillar">
+      <span class="pillar-num">03</span>
+      <h3 class="pillar-title">Security</h3>
+      <p class="pillar-desc">24/7 on-site security, controlled access, and professional management in verified, gated locations.</p>
+    </div>
+    <div class="pillar">
+      <span class="pillar-num">04</span>
+      <h3 class="pillar-title">Simplicity</h3>
+      <p class="pillar-desc">One point of contact. Straightforward booking. Everything handled — so you can focus on what you're here to do.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <span class="section-eyebrow">Guest Experiences</span>
+  <h2 class="section-title">What Our Guests Say</h2>
+  <div class="testimonial-grid">
+
+    <div class="testimonial-card">
+      <span class="quote-mark">"</span>
+      <p class="testimonial-text">We needed housing for three consultants on a three-month project in Lagos. TOBI made the entire process simple — one email, clear pricing, and everything was ready when they arrived.</p>
+      <div class="testimonial-author">
+        <p class="testimonial-name">Chidi Okonkwo</p>
+        <p class="testimonial-role">Head of Operations, Lagos — Financial Services Firm</p>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <span class="quote-mark">"</span>
+      <p class="testimonial-text">Coming back to Lagos after eight years, I needed something reliable. TOBI was the one place that looked exactly like the photos and felt exactly as described. I stayed for a month.</p>
+      <div class="testimonial-author">
+        <p class="testimonial-name">Adaeze Nwosu</p>
+        <p class="testimonial-role">Diaspora Guest — Returning from London</p>
+      </div>
+    </div>
+
+    <div class="testimonial-card">
+      <span class="quote-mark">"</span>
+      <p class="testimonial-text">I've been with TOBI for six months. The consistency is the thing — nothing broken, nothing missing, someone actually picks up when you call. That's rare in this city.</p>
+      <div class="testimonial-author">
+        <p class="testimonial-name">Femi Adeyemi</p>
+        <p class="testimonial-role">Long-Stay Resident — Management Consultant</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROPERTY OWNERS -->
+<section class="owners" id="owners" style="padding: 6rem 3rem;">
+  <div>
+    <span class="section-eyebrow">For Property Owners</span>
+    <h2 class="section-title">Own a Property?<br><em>Let's Maximise It.</em></h2>
+    <p class="section-body">We partner with landlords and property owners to transform apartments into high-performing, professionally managed short-let assets — without the management burden.</p>
+    <a href="#contact" class="btn-primary">Partner With Us</a>
+  </div>
+  <div>
+    <div class="benefit-grid">
+      <div class="benefit-item">
+        <span class="benefit-icon">₦</span>
+        <h4 class="benefit-title">Consistent Income</h4>
+        <p class="benefit-desc">Reliable, structured rental returns with regular payments and transparent reporting.</p>
+      </div>
+      <div class="benefit-item">
+        <span class="benefit-icon">✦</span>
+        <h4 class="benefit-title">Professional Management</h4>
+        <p class="benefit-desc">We handle everything — bookings, guest management, and day-to-day operations.</p>
+      </div>
+      <div class="benefit-item">
+        <span class="benefit-icon">◇</span>
+        <h4 class="benefit-title">Quality Tenants</h4>
+        <p class="benefit-desc">Vetted corporate guests, professionals, and long-stay residents who treat your property with care.</p>
+      </div>
+      <div class="benefit-item">
+        <span class="benefit-icon">⌂</span>
+        <h4 class="benefit-title">Property Maintenance</h4>
+        <p class="benefit-desc">Regular upkeep, prompt repairs, and a maintained standard that protects your asset's value.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <span class="section-eyebrow" style="display:block; text-align:center;">About TOBI</span>
+  <h2 class="section-title">Why We Exist</h2>
+  <div class="about-line"></div>
+  <p class="section-body" style="font-family: var(--serif); font-size: 1.15rem; font-style: italic; color: var(--charcoal);">The One Bedroom Institute was created to bring structure, reliability, and quality to Lagos' short-let market.</p>
+  <p class="section-body">We believe your stay in Lagos should be simple, predictable, and genuinely comfortable — every time. Not almost every time. Every time.</p>
+  <p class="section-body" style="max-width: 520px; margin: 0 auto;">Our goal is to become Lagos' most trusted short-let brand — the name that professionals, companies, and returning residents choose without hesitation.</p>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta" id="contact" style="padding: 8rem 3rem;">
+  <span class="section-eyebrow" style="display:block; text-align:center; color: var(--accent);">Ready When You Are</span>
+  <h2 class="section-title" style="color: var(--white); text-align: center; max-width: 600px; margin: 0 auto 1.5rem;">Find Your Space</h2>
+  <p class="section-body" style="text-align: center; max-width: 480px; margin: 0 auto 3rem; color: var(--sand);">Whether you need a week or a year, a solo stay or housing for a team — we have a space and a solution for you.</p>
+  <div class="final-cta-buttons">
+    <a href="tel:+2348000000000" class="btn-primary-inverse">Book Your Stay</a>
+    <a href="https://wa.me/2348000000000" class="btn-outline" style="border-color: var(--stone); color: var(--sand);">Speak to Us</a>
+  </div>
+
+  <!-- INQUIRY FORM -->
+  <div style="max-width: 520px; margin: 4rem auto 0; border: 1px solid #3D3730; padding: 2.5rem;">
+    <p style="font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--sand); margin-bottom: 2rem;">Send an Enquiry</p>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+      <input type="text" placeholder="Full Name" style="background: transparent; border: none; border-bottom: 1px solid #3D3730; color: var(--white); padding: 0.75rem 0; font-family: var(--sans); font-size: 0.85rem; font-weight: 300; outline: none; width: 100%; transition: border-color 0.2s;" onfocus="this.style.borderColor='#C9A96E'" onblur="this.style.borderColor='#3D3730'">
+      <input type="email" placeholder="Email Address" style="background: transparent; border: none; border-bottom: 1px solid #3D3730; color: var(--white); padding: 0.75rem 0; font-family: var(--sans); font-size: 0.85rem; font-weight: 300; outline: none; width: 100%; transition: border-color 0.2s;" onfocus="this.style.borderColor='#C9A96E'" onblur="this.style.borderColor='#3D3730'">
+    </div>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 1rem;">
+      <select style="background: transparent; border: none; border-bottom: 1px solid #3D3730; color: var(--stone); padding: 0.75rem 0; font-family: var(--sans); font-size: 0.85rem; font-weight: 300; outline: none; width: 100%; cursor: pointer; appearance: none;">
+        <option value="" disabled selected>Stay Type</option>
+        <option>Short Stay (1–7 nights)</option>
+        <option>Extended Stay (1–4 weeks)</option>
+        <option>Long Stay (1 month+)</option>
+        <option>Corporate Housing</option>
+      </select>
+      <select style="background: transparent; border: none; border-bottom: 1px solid #3D3730; color: var(--stone); padding: 0.75rem 0; font-family: var(--sans); font-size: 0.85rem; font-weight: 300; outline: none; width: 100%; cursor: pointer; appearance: none;">
+        <option value="" disabled selected>Location</option>
+        <option>Ikoyi</option>
+        <option>Lekki Phase 1</option>
+        <option>No Preference</option>
+      </select>
+    </div>
+    <textarea placeholder="Tell us more about your stay..." rows="3" style="background: transparent; border: none; border-bottom: 1px solid #3D3730; color: var(--white); padding: 0.75rem 0; font-family: var(--sans); font-size: 0.85rem; font-weight: 300; outline: none; width: 100%; resize: none; margin-bottom: 1.5rem; display: block; transition: border-color 0.2s;" onfocus="this.style.borderColor='#C9A96E'" onblur="this.style.borderColor='#3D3730'"></textarea>
+    <button onclick="alert('Thank you — we will be in touch within 24 hours.')" style="background: var(--accent); color: var(--black); border: none; padding: 0.9rem 2rem; font-family: var(--sans); font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 400; cursor: pointer; transition: background 0.2s; width: 100%;" onmouseover="this.style.background='#B8934A'" onmouseout="this.style.background='#C9A96E'">Submit Enquiry</button>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <p class="footer-brand">The One Bedroom Institute</p>
+      <p class="footer-tagline">Premium, professionally managed one-bedroom apartments in Ikoyi and Lekki, Lagos.</p>
+    </div>
+    <div>
+      <p class="footer-heading">Pages</p>
+      <ul class="footer-links">
+        <li><a href="#apartments">Apartments</a></li>
+        <li><a href="#corporate">Corporate</a></li>
+        <li><a href="#owners">Partner With Us</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-heading">Locations</p>
+      <ul class="footer-links">
+        <li><a href="#">Ikoyi, Lagos</a></li>
+        <li><a href="#">Lekki Phase 1</a></li>
+      </ul>
+      <p class="footer-heading" style="margin-top: 1.5rem;">Hours</p>
+      <ul class="footer-links">
+        <li><a href="#">Mon – Fri, 8am – 8pm</a></li>
+        <li><a href="#">Sat – Sun, 9am – 6pm</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-heading">Contact</p>
+      <div class="footer-contact-item">
+        <span class="footer-contact-label">Email</span>
+        <span class="footer-contact-value"><a href="mailto:contactus@usetobi.com">contactus@usetobi.com</a></span>
+      </div>
+      <div class="footer-contact-item">
+        <span class="footer-contact-label">Phone</span>
+        <span class="footer-contact-value"><a href="tel:+2348000000000">+234 800 000 0000</a></span>
+      </div>
+      <div class="footer-contact-item">
+        <span class="footer-contact-label">WhatsApp</span>
+        <span class="footer-contact-value"><a href="https://wa.me/2348000000000">Chat with us</a></span>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2025 The One Bedroom Institute. All rights reserved.</span>
+    <span>Lagos, Nigeria</span>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/2348000000000" class="whatsapp-float" title="Chat on WhatsApp" target="_blank">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="white">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+</body>
+</html>
